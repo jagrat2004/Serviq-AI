@@ -83,7 +83,7 @@ ServiqAI is a comprehensive web-based platform that empowers businesses to creat
 1. **Clone the repository**
    ```bash
    git clone <repository-url>
-   cd support-ai
+   cd <to-project-folder>
    ```
 
 2. **Install dependencies**
