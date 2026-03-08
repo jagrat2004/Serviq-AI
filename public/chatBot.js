@@ -1,7 +1,7 @@
 (function () {
 
-    // const api_Url = "https://support-ai-tau.vercel.app/api/chat"  // for production
-    const api_Url = "http://localhost:3000/api/chat"  //for development
+    const api_Url = "https://serviq-ai.vercel.app/api/chat"  // for production
+    //const api_Url = "http://localhost:3000/api/chat"  //for development
 
     const scriptTag = document.currentScript;
     const ownerId = scriptTag.getAttribute("data-owner-id")
